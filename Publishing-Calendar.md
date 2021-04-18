@@ -2,7 +2,7 @@
 ## 2021
 
 * January
-    * [NOTEBOOK] Picollino: rough Pico-8 study notes on movement
+    * ~[NOTEBOOK] Picollino: rough Pico-8 study notes on movement~
 * February
     * [NOTEBOOK] How I dealt with a nagging ingestion problem in Redisgraph
 * March
