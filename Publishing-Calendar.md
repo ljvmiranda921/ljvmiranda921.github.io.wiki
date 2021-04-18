@@ -2,26 +2,26 @@
 ## 2021
 
 * January
-    * ~[NOTEBOOK] Picollino: rough Pico-8 study notes on movement~
+    * ~[Notebook] Picollino: rough Pico-8 study notes on movement~
 * February
-    * [NOTEBOOK] How I dealt with a nagging ingestion problem in Redisgraph
+    * ~[Notebook] How I dealt with a nagging ingestion problem in Redisgraph~
 * March
-    * [NOTEBOOK] How to migrate from Disqus to Utterances in your Jekyll blog
+    * ~[Notebook] How to migrate from Disqus to Utterances in your Jekyll blog~
 * April
-    * [NOTEBOOK] How to add tables to Contentful
-    * [NOTEBOOK] What are Nodes and Scenes in Godot? A cooking perspective
+    * ~[Notebook] How to add tables to Contentful~
+    * [Notebook] What are Nodes and Scenes in Godot? A cooking perspective
 * May
-    * [NOTEBOOK] Navigating the MLOps landscape
+    * [Notebook] Navigating the MLOps landscape
 * June
-    * [NOTEBOOK] Tiny Haskell Chicken
+    * [Notebook] Tiny Haskell Chicken
 * July
-    * [PROJECT] Making my very first game
+    * [Project] Making my very first game
 * August
-    * [LIFE] Working title: Growth decision framework
-    * [NOTEBOOK] For your consideration, a functional approach to neural networks
+    * [Life] Working title: Growth decision framework
+    * [Notebook] For your consideration, a functional approach to neural networks
 * September
-    * [NOTEBOOK] Travelling cat-feeder algorithm
-    * [NOTEBOOK] Working title: State of active learning in research and industry (RRL)
+    * [Notebook] Travelling cat-feeder algorithm
+    * [Notebook] Working title: State of active learning in research and industry (RRL)
 * October
 * November
 * December
