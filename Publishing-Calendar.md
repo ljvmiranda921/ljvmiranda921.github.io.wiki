@@ -9,7 +9,7 @@
     * ~[Notebook] How to migrate from Disqus to Utterances in your Jekyll blog~
 * April
     * ~[Notebook] How to add tables to Contentful~
-    * [Notebook] What are Nodes and Scenes in Godot? A cooking perspective
+    * ~[Notebook] What are Nodes and Scenes in Godot? A cooking perspective~
 * May
     * [Notebook] Navigating the MLOps landscape
 * June
