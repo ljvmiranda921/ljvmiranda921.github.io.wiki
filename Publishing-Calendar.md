@@ -18,10 +18,10 @@
 * July
     * [Project] Abyss&mdash;creating my very first game
 * August
-    * [Life] Working title: Growth decision framework
+    * [Notebook] Travelling cat-feeder algorithm
     * [Notebook] For your consideration, a functional approach to neural networks
 * September
-    * [Notebook] Travelling cat-feeder algorithm
+    * [Life] Working title: Growth decision framework
     * [Notebook] Working title: State of active learning in research and industry (RRL)
 * October
 * November
