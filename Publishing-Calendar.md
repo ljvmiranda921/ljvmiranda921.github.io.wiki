@@ -13,10 +13,9 @@
 * May
     * [Notebook] Navigating the MLOps landscape
 * June
-    * [Notebook] Tiny Haskell Chicken OR
-    * [Notebook] How to setup Github Actions CI/CD for Godot and itch.io
-* July
     * [Project] Abyss&mdash;creating my very first game
+* July
+    * [Notebook] Tiny Haskell Chicken 
 * August
     * [Notebook] Travelling cat-feeder algorithm
     * [Notebook] For your consideration, a functional approach to neural networks
