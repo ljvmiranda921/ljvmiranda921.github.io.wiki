@@ -15,9 +15,10 @@
 * June
     * [Project] Abyss&mdash;creating my very first game
 * July
-    * [Notebook] Tiny Haskell Chicken 
-* August
+    * [Notebook] Tiny Haskell Chicken
     * [Notebook] Travelling cat-feeder algorithm
+* August
+    * [Notebook] How to setup a Terraria server on AWS (with terraform stuff)
     * [Notebook] For your consideration, a functional approach to neural networks
 * September
     * [Life] Working title: Growth decision framework
