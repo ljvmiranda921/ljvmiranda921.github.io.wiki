@@ -11,12 +11,13 @@
     * ~[Notebook] How to add tables to Contentful~
     * ~[Notebook] What are Nodes and Scenes in Godot? A cooking perspective~
 * May
-    * [Notebook] Navigating the MLOps landscape
+    * ~[Notebook] Navigating the MLOps landscape~
 * June
-    * [Project] Abyss&mdash;creating my very first game
+    * [Notebook] What can the Avengers:Endgame teach us about Git
+    * [Project] Five lessons I learned when making my first game&mdash;Abyss
 * July
     * [Notebook] Tiny Haskell Chicken
-    * [Notebook] Travelling cat-feeder algorithm
+    * [Notebook] Travelling cat-feeder algorithm (?)
 * August
     * [Notebook] How to setup a Terraria server on AWS (with terraform stuff)
     * [Notebook] For your consideration, a functional approach to neural networks
