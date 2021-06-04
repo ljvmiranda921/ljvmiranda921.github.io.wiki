@@ -14,18 +14,19 @@
     * ~[Notebook] Navigating the MLOps landscape~
 * June
     * [Notebook] What can the Avengers:Endgame teach us about Git
-    * [Project] Five lessons I learned when making my first game&mdash;Abyss
 * July
     * [Notebook] Tiny Haskell Chicken
     * [Notebook] Travelling cat-feeder algorithm (?)
 * August
     * [Notebook] How to setup a Terraria server on AWS (with terraform stuff)
-    * [Notebook] For your consideration, a functional approach to neural networks
+    * [Project] Five lessons I learned when making my first game&mdash;Abyss
 * September
     * [Life] Working title: Growth decision framework
-    * [Notebook] Working title: State of active learning in research and industry (RRL)
 * October
+    * [Notebook] For your consideration, a functional approach to neural networks
 * November
+    * [Notebook] Working title: State of active learning in research and industry (RRL)
 * December
-
+    * [Life] Knowledge Value Chain
+    * [Life/EOY] Writing OKRs Status Report
 
