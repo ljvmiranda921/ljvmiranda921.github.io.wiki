@@ -13,7 +13,7 @@
 * May
     * ~[Notebook] Navigating the MLOps landscape~
 * June
-    * [Notebook] What can the Avengers:Endgame teach us about Git
+    * ~[Notebook] What can the Avengers:Endgame teach us about Git~
 * July
     * [Notebook] Tiny Haskell Chicken
     * [Notebook] Travelling cat-feeder algorithm (?)
