@@ -24,8 +24,10 @@
     * ~[Life] Working title: Growth decision framework~
 * October
     * [Notebook] For your consideration, a functional approach to neural networks
+        * Do prep work on September
 * November
     * [Notebook] Working title: State of active learning in research and industry (RRL)
+        * Do prep work on August
 * December
     * [Life] Knowledge Value Chain
     * [Life/EOY] Writing OKRs Status Report
