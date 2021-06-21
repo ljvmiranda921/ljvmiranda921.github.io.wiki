@@ -19,9 +19,9 @@
     * [Notebook] Travelling cat-feeder algorithm (?)
 * August
     * [Notebook] How to setup a Terraria server on AWS (with terraform stuff)
-    * [Project] Five lessons I learned when making my first game&mdash;Abyss
+    * ~[Project] Five lessons I learned when making my first game&mdash;Abyss~
 * September
-    * [Life] Working title: Growth decision framework
+    * ~[Life] Working title: Growth decision framework~
 * October
     * [Notebook] For your consideration, a functional approach to neural networks
 * November
