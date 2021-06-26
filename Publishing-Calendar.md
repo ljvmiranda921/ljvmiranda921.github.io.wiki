@@ -17,6 +17,7 @@
 * July
     * [Notebook] Tiny Haskell Chicken
     * [Notebook] Travelling cat-feeder algorithm (?)
+    * [Notebook] Working title: State of active learning in research and industry (RRL)
 * August
     * [Notebook] How to setup a Terraria server on AWS (with terraform stuff)
     * ~[Project] Five lessons I learned when making my first game&mdash;Abyss~
@@ -26,8 +27,7 @@
     * [Notebook] For your consideration, a functional approach to neural networks
         * Do prep work on September
 * November
-    * [Notebook] Working title: State of active learning in research and industry (RRL)
-        * Do prep work on August
+    * [Life] My favorite mental models
 * December
     * [Life] Knowledge Value Chain
     * [Life/EOY] Writing OKRs Status Report
