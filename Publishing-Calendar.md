@@ -15,8 +15,6 @@
 * June
     * ~[Notebook] What can the Avengers:Endgame teach us about Git~
 * July
-    * [Notebook] Tiny Haskell Chicken
-    * [Notebook] Travelling cat-feeder algorithm (?)
     * [Notebook] Working title: State of active learning in research and industry (RRL)
 * August
     * [Notebook] How to setup a Terraria server on AWS (with terraform stuff)
@@ -32,3 +30,7 @@
     * [Life] Knowledge Value Chain
     * [Life/EOY] Writing OKRs Status Report
 
+### Backlog
+
+* [Notebook] Tiny Haskell Chicken
+* [Notebook] Travelling cat-feeder algorithm (?)
