@@ -15,13 +15,14 @@
 * June
     * ~[Notebook] What can the Avengers:Endgame teach us about Git~
 * July
-    * [Notebook] Working title: State of active learning in research and industry (RRL)
+    * ~[Notebook] Working title: State of active learning in research and industry (RRL)~
 * August
-    * [Notebook] How to setup a Terraria server on AWS (with terraform stuff)
+    * ~[Notebook] The Illustrated VQGAN~
     * ~[Project] Five lessons I learned when making my first game&mdash;Abyss~
 * September
     * ~[Life] Working title: Growth decision framework~
 * October
+    * ~[Notebook] AI-generated monsters~
     * [Notebook] For your consideration, a functional approach to neural networks
         * Do prep work on September
 * November
@@ -34,3 +35,4 @@
 
 * [Notebook] Tiny Haskell Chicken
 * [Notebook] Travelling cat-feeder algorithm (?)
+* [Notebook] How to setup a Terraria server on AWS (with terraform stuff)
