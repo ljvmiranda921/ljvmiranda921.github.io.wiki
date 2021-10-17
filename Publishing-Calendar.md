@@ -23,16 +23,21 @@
     * ~[Life] Working title: Growth decision framework~
 * October
     * ~[Notebook] AI-generated monsters~
-    * [Notebook] For your consideration, a functional approach to neural networks
-        * Do prep work on September
 * November
-    * [Life] My favorite mental models
+    * [Notebook] spaCy config and projects
 * December
-    * [Life] Knowledge Value Chain
-    * [Life/EOY] Writing OKRs Status Report
+    * [Notebook] Understanding the spaCy config file (visuals)
+
+### Milestone blogposts
+* [Notebook] Learning a codebase (maybe after six months in spaCy? and once you had a few features implemented under your belt)
 
 ### Backlog
 
 * [Notebook] Tiny Haskell Chicken
 * [Notebook] Travelling cat-feeder algorithm (?)
 * [Notebook] How to setup a Terraria server on AWS (with terraform stuff)
+* [Life] Knowledge Value Chain
+* [Life/EOY] Writing OKRs Status Report
+* [Life] My favorite mental models
+* [Notebook] For your consideration, a functional approach to neural networks
+        * Do prep work on September
