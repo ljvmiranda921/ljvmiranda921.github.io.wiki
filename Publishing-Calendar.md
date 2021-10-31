@@ -24,14 +24,21 @@
 * October
     * ~[Notebook] AI-generated monsters~
 * November
-    * [Notebook] spaCy config and projects
+    * ~[Notebook] spaCy config and projects~
 * December
-    * [Notebook] Understanding the spaCy config file (visuals)
+    * [Notebook] Word vectors from scratch
+    * Stretch: [Notebook] Attention is a form of information retrieval
+
+### High-interest for me
+* A quick RRL on Tagalog grammar. 
+    - Still unsure how to structure this properly
+    - Maybe can coincide with my spaCy tl contribution?
+    - Related (can be separate post): writing a Tagalog noun-chunker
 
 ### Milestone blogposts
 * [Notebook] Learning a codebase (maybe after six months in spaCy? and once you had a few features implemented under your belt)
 
-### Backlog
+### Icebox
 
 * [Notebook] Tiny Haskell Chicken
 * [Notebook] Travelling cat-feeder algorithm (?)
@@ -41,3 +48,4 @@
 * [Life] My favorite mental models
 * [Notebook] For your consideration, a functional approach to neural networks
         * Do prep work on September
+* [Notebook] Understanding the spaCy config file (visuals)
